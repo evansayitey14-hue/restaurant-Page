@@ -1,0 +1,464 @@
+body{
+    background-color: rgb(21, 132, 160);
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ /* header */
+header{
+    background-color: #ffffff;
+    height: 70px;
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+/*nav and button*/
+nav{
+    display: flex;
+    gap:40px;
+}
+button{
+    height: 45px;
+    width: 80px;
+    border-radius: 10px 10px 0px 0px;
+    border: none;
+    font-size: 20px;
+    margin-top: 16px;
+}
+
+button:hover{
+    background-color: rgb(45, 111, 155);
+    cursor: pointer;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    color: white;
+}
+
+/*content*/
+/* Remove or fix the height on #content */
+#content{
+    min-height: calc(100vh - 70px); /* Full viewport minus header height */
+    border: 2px solid rgb(0, 0, 0);
+    width: 80%;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    border-radius: 15px;
+    gap: 30px;
+    padding: 20px; /* Add some padding */
+}
+
+/* Also update .homeContainer to not have fixed height */
+.homeContainer{
+    background-color: rgb(255, 255, 255);
+    max-height: 300px; /* Use min-height instead of height */
+    width: 800px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+}
+
+.titleContainer{
+    background-color: rgb(255, 255, 255);
+    width: 100%; /* Make it fill the container */
+    height: 100px; /* Reduced from 200px */
+    color: darkslategray;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;;
+    border-radius: 10px 10px 0 0;
+}
+
+.title{
+    font-size: 2.5rem;
+    text-align: center;
+    padding: 20px;
+    margin-left: 40px;
+    z-index: 1;
+}
+
+.imgContainer1{
+    margin: 10px;
+    position: relative;
+    top: -20px;
+    right: -190px;
+    background-image: url(./images/images.jpeg);
+}
+
+.imgContainer2{
+    margin: 10px;
+    position: relative;
+    bottom: -20px;
+    left: -453px;
+    background-image: url(./images/images.jpeg);
+    z-index: 0;
+    
+}
+
+/* adsection*/
+.adSection{
+    background-color: rgb(255, 255, 255);
+    min-height: 300px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px 0px 15px 0px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+}
+
+.adText{
+    font-size: 1.5rem;
+    text-align: center;
+    color: darkslategray;
+    line-height: 1.5rem;
+}
+
+.quoteAuthor{
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: gray;
+}
+.imgContainer3{
+    position: relative;
+    background-image: url(./images/invite.jpg);
+    background-position: center;
+}
+
+
+/*hourSection*/
+.hoursSection{
+    background-color: rgb(255, 255, 255);
+    min-height: 300px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px 0px 15px 0px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+    margin-top:20px ;
+}
+
+.hoursTitle{
+    font-size: 1.8rem;
+    color: rgb(0, 90, 112);
+    margin-bottom: 10px;
+    margin-right: 300px;
+}
+.hoursList{
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: darkslategray;
+    line-height: 1.5rem;
+}
+
+/*locationContainer*/
+.locationContainer{
+    background-color: rgb(255, 255, 255);
+    max-height: 300px; /* Use min-height instead of height */
+    width: 800px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+  
+}
+.locationTitle{
+    font-size: 1.8rem;
+    color: rgb(0, 90, 112);
+    margin-bottom: 10px;
+    margin-right: 300px;
+}
+.locationDetails{
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: darkslategray;
+    line-height: 1.5rem;
+}
+
+
+
+/*Menu Container*/
+.menuContainer{
+    background-color: rgb(255, 255, 255);
+    max-height: 200px; /* Use min-height instead of height */
+    width: 800px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+}
+
+/*image container4*/
+.imgContainer4{
+    position: relative;
+    background-image: url(./images/chef.png);
+    background-position: center;
+    bottom:180px ;
+    z-index: 0;
+}
+
+.menuHeading{
+    font-size: 40px;
+    z-index: 1;
+    color: rgb(96, 161, 161);
+}
+.menuTitle{
+    margin-top:70px ;
+}
+
+/*Beverage container**/
+
+.beverageContainer{
+    background-color: rgb(255, 255, 255);
+    max-height: 200px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+
+}
+.beverageTitleContainer{
+    font-size: 30px;
+    z-index: 1;
+    color: rgb(96, 161, 161);
+}
+.imgContainer5{
+    position: relative;
+    background-image: url(./images/beverage.png);
+    background-position: center;
+    z-index: 0;
+
+}
+.productContainer1{
+    background-color: rgb(255, 255, 255);
+    min-height: 380px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px 0px 15px 0px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+    margin-top:20px ;
+}
+.productContainer1Title{
+    margin-right: 270px;
+    font-size: 30px;
+    z-index: 1;
+    color: rgb(96, 161, 161);
+}
+.productContainer1Description{
+    font-size: 1.5rem;
+    color: darkslategray;
+    line-height: 2.0rem;
+
+}
+.productPrice1{
+    font-size: 1.5rem;
+    color: darkslategray;
+    margin-right: 200px;
+
+}
+.product1ImageContainer{
+    border-radius: 10px;
+    margin-left: 130px;
+    position: relative;
+    top: -50px;
+}
+
+/*product2*/
+.productContainer2{
+    background-color: rgb(255, 255, 255);
+    min-height: 380px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px 0px 15px 0px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+    margin-top:20px ;
+}
+.productContainer2Title{
+    margin-right: 270px;
+    font-size: 30px;
+    z-index: 1;
+    color: rgb(96, 161, 161);
+}
+.productContainer2Description{
+    font-size: 1.5rem;
+    color: darkslategray;
+    line-height: 2.0rem;
+
+}
+.productPrice2{
+    font-size: 1.5rem;
+    color: darkslategray;
+    margin-right: 200px;
+
+}
+.product2ImageContainer{
+    border-radius: 10px;
+    margin-left: 130px;
+    position: relative;
+    top: -50px;
+}
+
+/*contact container*/
+.contactContainer{
+    background-color: rgb(255, 255, 255);
+    max-height: 200px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+
+}
+.imgContainer6{
+    position: relative;
+    background-image: url(./images/contactus.png);
+    background-position: center;
+    bottom: 10px;
+    z-index: 0;
+}
+.contactTitle{
+    position: relative;
+    top: -20px;
+    z-index: 0;
+}
+.infoContainer{
+    background-color: rgb(255, 255, 255);
+    max-height: 200px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+
+}
+
+/*sidesContainer*/
+
+.sidesContainer{
+    background-color: rgb(255, 255, 255);
+    max-height: 200px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+
+}
+.sidesTitleContainer{
+    position: relative;
+    font-size: 30px;
+    z-index: 0;
+    color: rgb(96, 161, 161);
+}
+.imgContainer7{
+    position: relative;
+    background-image: url(./images/sides.png);
+    background-position: center;
+    z-index: 1;
+    top: 10px;
+
+}
+/*product3*/
+.productContainer3{
+    background-color: rgb(255, 255, 255);
+    min-height: 380px; /* Use min-height instead of height */
+    width: 500px;
+    border-radius: 15px 0px 15px 0px;
+    box-shadow: 0px 4px 15px rgba(2, 62, 97, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid rgb(19, 17, 17);
+    border-left:10px solid rgb(126, 118, 72);
+    margin-top:20px ;
+}
+.productContainer3Title{
+    margin-right: 270px;
+    font-size: 30px;
+    z-index: 1;
+    color: rgb(96, 161, 161);
+}
+.productContainer3Description{
+    font-size: 1.5rem;
+    color: darkslategray;
+    line-height: 2.0rem;
+
+}
+.productPrice3{
+    font-size: 1.5rem;
+    color: darkslategray;
+    margin-right: 200px;
+
+}
+.product3ImageContainer{
+    border-radius: 10px;
+    margin-left: 130px;
+    position: relative;
+    top: -50px;
+}
+
+
